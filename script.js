@@ -67,7 +67,7 @@ const es = {
   "proj.other": "Otros proyectos",
   "other.desc": "Herramientas personales que creo para resolver mis propios problemas.",
   "proj.jobscout.meta": "Python · Herramienta personal · 2026",
-  "proj.jobscout.desc": "Herramienta de automatización local que rastrea y selecciona ofertas de empleo relevantes en español e inglés, verifica la fecha real de publicación, descarta agregadores y cruza datos con Gmail para mostrar solo oportunidades nuevas en un panel web estático. Creada con Google Antigravity, usando Claude y Gemini.",
+  "proj.jobscout.desc": "Herramienta de automatización local que rastrea portales y APIs directas de ATS (Greenhouse, Ashby, Lever, Workable) en español e inglés, verifica la fecha real de publicación, descarta agregadores y etiqueta ofertas por área y seniority. Integra la API de Gemini con controles de coste cero (peticiones por lotes, caché local, límite diario y respaldo por reglas) para validar el trabajo en remoto real, puntuar el encaje y clasificar avisos de Gmail, mostrando oportunidades nuevas en un panel web sin servidor con KPIs, filtros y triaje. Creada con Google Antigravity, usando Claude y Gemini.",
   "proj.remind.meta": "Android · octubre de 2026",
   "proj.remind.desc": "App de recordatorios de eventos con widget en la pantalla de inicio que muestra tu próximo evento y accesos rápidos a la lista y a crear eventos.",
   "proj.student": "Proyectos de estudios",
